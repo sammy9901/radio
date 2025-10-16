@@ -123,7 +123,7 @@ export function ManualTuning({
           
           {/* Available Frequencies Dropdown */}
           {showFrequencyList && (
-            <div className="mt-3">
+          <div className="mt-3">
               <label className="text-xs text-muted-foreground block mb-2">Available Frequencies</label>
               <div className="max-h-60 overflow-y-auto space-y-2 border rounded-lg p-2">
                 {frequencies.map((freq) => (
@@ -137,7 +137,7 @@ export function ManualTuning({
                       <div className="flex items-center gap-2">
                         <span className="font-mono text-sm">{freq.frequency.toFixed(3)} MHz</span>
                         <Badge variant="outline" className="text-xs">{freq.modulation}</Badge>
-                        {freq.isEncrypted && (
+                      {freq.isEncrypted && (
                           <Badge variant="destructive" className="text-xs">ENC</Badge>
                         )}
                       </div>

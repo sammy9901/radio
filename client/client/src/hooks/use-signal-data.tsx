@@ -1,13 +1,6 @@
 import { useState, useCallback } from "react";
 import { useWebSocket } from "./use-websocket";
-import { type SignalData, type WaterfallRow } from "@shared/schema";
-
-export interface DecrypterFlow {
-  tuningPhase: 'scan' | 'tune' | 'locked';
-  availableFrequencies: Array<{ id: string; frequency: number; name: string; modulation: string; isEncrypted?: boolean }>;
-  selectedFrequency: { id: string; frequency: number; name: string; modulation: string; isEncrypted?: boolean } | null;
-  decryptionStatus: 'idle' | 'decrypting' | 'success' | 'error';
-}
+import { type SignalData, type WaterfallRow, type DecrypterFlow } from "@shared/schema";
 
 export function useSignalData() {
   const [currentSignal, setCurrentSignal] = useState<SignalData | null>(null);
